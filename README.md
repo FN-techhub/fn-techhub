@@ -112,7 +112,7 @@ Problem Solving            █████████████████�
 
 <p align="left">
   <a href="https://www.linkedin.com/in/f-n-739034240/">
-    <img src="https://img.shields.io/badge/LinkedIn-Fred%20Nyakundi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-FN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:fred.nyakundu@my.tccd.edu">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
