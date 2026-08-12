@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**FN-techhub/fn-techhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, welcome to FN-Techhub
 
-Here are some ideas to get you started:
+## Full-Stack Developer | AI Data Quality Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building scalable web applications and AI-powered solutions.
+
+### 🚀 Tech Stack
+- React
+- JavaScript
+- Python
+- Django
+- Git & GitHub
+- REST APIs
+
+### 📌 Featured Projects
+- School Management System
+- Fitness Tracker
+- AI Content Evaluation Tools
+
+### 📫 Connect
+- LinkedIn
+- Email
